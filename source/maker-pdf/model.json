@@ -1,0 +1,60 @@
+{
+  "\\layout\\2025_09_23": [
+    ".gitattributes",
+    "config.json",
+    "manifest.json",
+    "model.safetensors",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "README.md",
+    "specials.json",
+    "specials_dict.json",
+    "special_tokens_map.json",
+    "tokenizer_config.json",
+    "training_args.bin",
+    "vocab_math.json"
+  ],
+  "\\ocr_error_detection\\2025_02_18": [
+    ".gitattributes",
+    "config.json",
+    "manifest.json",
+    "model.safetensors",
+    "README.md",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.txt"
+  ],
+  "\\table_recognition\\2025_02_18": [
+    ".gitattributes",
+    "config.json",
+    "manifest.json",
+    "model.safetensors",
+    "preprocessor_config.json",
+    "README.md"
+  ],
+  "\\text_detection\\2025_05_07": [
+    ".gitattributes",
+    "config.json",
+    "manifest.json",
+    "model.safetensors",
+    "preprocessor_config.json",
+    "README.md",
+    "training_args.bin"
+  ],
+  "\\text_recognition\\2025_09_23": [
+    ".gitattributes",
+    "config.json",
+    "manifest.json",
+    "model.safetensors",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "README.md",
+    "specials.json",
+    "specials_dict.json",
+    "special_tokens_map.json",
+    "tokenizer_config.json",
+    "training_args.bin",
+    "vocab_math.json"
+  ]
+}

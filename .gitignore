@@ -1,2 +1,4 @@
 *.gguf
+*.whl
+
 dev-*
